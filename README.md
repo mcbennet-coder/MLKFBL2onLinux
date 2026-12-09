@@ -1,5 +1,11 @@
 # Mod Loader Kit for Borderlands 2 on Linux
 
+> ⚠️ **Disclaimer:** 
+> This repository is **strictly a collection and installation guide** — it is not a source of original development. 
+> The **PythonSDK** included in this bundle is taken directly from the official [Willow2 Mod Manager v3.4 release](https://github.com/bl-sdk/willow2-mod-manager/releases/tag/v3.4). 
+> 
+> **I do not claim ownership of the source code, and I bear no responsibility for any issues, damages, or violations.** There is no custom license applied to this repository; it is purely a re-upload of existing files for convenience.
+
 > ⚠️ **Important:** This is the **Linux version** of the kit.
 > Tested on **Steam Deck** and **Linux Mint** (`7.0.0-44-generic`).
 
