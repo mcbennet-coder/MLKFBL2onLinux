@@ -30,7 +30,7 @@ Before installing the mod loader, you **must ensure** that a custom Proton versi
 4. Check the box **"Force the use of a specific Steam Play compatibility tool"**.
 5. Select **`GE-Proton11-16-x86_64`** (or any newer GE-Proton version) from the dropdown.
 
-> 💡 **Tip:** If you don't have GE-Proton installed, you can get it via **ProtonUp-Qt** (shown in your screenshot) or **ProtonUp-Plus**. Make sure it's installed to your Steam compatibility tools directory.
+> 💡 **Tip:** If you don't have GE-Proton installed, you can get it via **ProtonUp-Qt** or **ProtonUp-Plus**. Make sure it's installed to your Steam compatibility tools directory.
 
 ---
 
