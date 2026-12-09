@@ -57,13 +57,13 @@ Optionally, you can also extract a mod collection into the **`sdk_mods`** folder
 In **Steam**, right-click **Borderlands 2** → **Properties** → **General** → **Launch Options**, and paste the following command:
 
 ```
-WINEDLLOVERRIDES="ddraw=n,b"
+- WINEDLLOVERRIDES="ddraw=n,b"
 ```
 
 If you'd like to skip the launcher and intro cinematics, use the extended version:
 
 ```
-WINEDLLOVERRIDES="ddraw=n,b" -nolauncher -nostartupmovies -nomovies
+- WINEDLLOVERRIDES="ddraw=n,b" -nolauncher -nostartupmovies -nomovies
 ```
 
 ---
@@ -72,7 +72,7 @@ WINEDLLOVERRIDES="ddraw=n,b" -nolauncher -nostartupmovies -nomovies
 
 | Option | Description |
 |--------|-------------|
-| `WINEDLLOVERRIDES="ddraw=n,b"` | Integrates **PythonSDK** into the game via Wine. |
+| `- WINEDLLOVERRIDES="ddraw=n,b"` | Integrates **PythonSDK** into the game via Wine. |
 | `-nolauncher` | Disables the built-in launcher — the game starts immediately. |
 | `-nostartupmovies` | Skips the initial cutscenes. |
 | `-nomovies` | Skips loading screens and some cutscenes (e.g., the *Scooter* scene). ⚠️ **Not allowed in speedruns.** |
